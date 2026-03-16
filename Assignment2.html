@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title></title>
+    <style>
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: green;
+            color: white;
+            padding: 20px;
+
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(194, 243, 120);
+            height: 350px;
+            color: white;
+            text-align: center;
+            background-image: url(./Hero.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: scroll;
+
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            border: none;
+            background: white;
+            color: green;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .fresh {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px;
+        }
+
+        .freshimage {
+            display: flex;
+            gap: 20px;
+        }
+
+        .fresh-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .Card {
+            width: 100px;
+            height: 100px;
+        }
+
+        .Products {
+            height: 400px;
+            background: #00ff00;
+            padding: 50px;
+            border-radius: 200px 200px 0 0;
+            text-align: center;
+
+
+        }
+
+        .MainCard {
+            display: flex;
+            justify-content: center;
+        }
+
+        .Card {
+            width: 200px;
+            height: 250px;
+            background-color: white;
+            color: Black;
+            padding: 10px;
+            text-align: center;
+            border: 2px solid black;
+            border-radius: 30px;
+            margin: 10px;
+        }
+        .Card:hover{
+            background-color: #00ff00;
+        }
+
+        .Card button {
+            flex-direction: column;
+            background-color: green;
+            color: black;
+        }
+
+        .ReviewsCard {
+            width: 350px;
+            height: 150px;
+            background-color: #00ff00;
+            color: black;
+            border: 3px solid black;
+            border-radius: 30px;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+
+        }
+
+        .humantext {
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        .MainReviewsCard {
+            display: flex;
+            justify-content: center;
+        }
+
+        .WhyBackground {
+            width: 900px;
+            height: 1000px;
+            padding: 10px;
+            background-color: #08b408;
+            border: 3px solid #1ba01b;
+            color: white;
+            border-top-right-radius: 350px;
+            border-bottom-right-radius: 350px;
+            margin: 30px;
+
+        }
+
+        .why {
+            display: flex;
+            align-items: center;
+
+
+        }
+
+        .Kid {
+            display: flex;
+            gap: 20px;
+        }
+
+        .text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .Guava {
+            display: flex;
+            gap: 20px;
+        }
+
+        .Guavatext {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .Mango2 {
+            display: flex;
+            gap: 20px;
+        }
+
+        .Mango2text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .MainMainCard {
+            display: flex;
+            border: 3px solid #00ff00;
+            justify-content: center;
+            border-top-left-radius: 150px;
+            border-bottom-right-radius: 150px;
+        }
+
+        .MainMainCard:hover {
+            background-color: #00ff00;
+        }
+
+        footer {
+            background-color: #08b408;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h2>Fruitshop</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Custom</a>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <h1>Fresh and Organic</h1>
+        <button>Order now</button>
+
+    </section>
+
+    <section class="fresh">
+        <div class="freshimage">
+            <img src="./Fruit basket.png" alt="" width="250px" height="250px">
+        </div>
+
+
+        <div class="fresh-text">
+            <h2>Fresh Fruits</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium maxime iusto quas consectetur
+                placeat porro nulla aperiam maiores ab, vitae distinctio mollitia facere iure totam enim eius deleniti
+                magnam modi?.</p>
+        </div>
+
+    </section>
+    <section class="Products">
+        <h2>Avialable Products</h2>
+        <div class="MainCard">
+
+            <div class="Card">
+                <img src="./banana.jpg" alt="" width="100px" height="100px">
+                <h4>Banana</h4>
+                <p>40</p>
+                <button>Order now</button>
+
+            </div>
+
+            <div class="Card">
+                <img src="./watermelon.jpg" alt="" width="100px" height="100px">
+                <h4>Watermelon</h4>
+                <p>40</p>
+                <button>Order now</button>
+
+            </div>
+
+            <div class="Card">
+
+                <img src="./orange.jpg" alt="" width="100px" height="100px">
+                <h4>Orange</h4>
+                <p>40</p>
+                <button>Order now</button>
+
+
+            </div>
+
+            <div class="Card">
+
+                <img src="./Mango.jpg" alt="" width="100px" height="100px">
+                <h4>Mango</h4>
+                <p>40</p>
+                <button>Order now</button>
+
+
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+
+    <center>
+        <h2>Our Customer Reviews</h2>
+    </center>
+
+    <section class="reviews">
+        <div class="MainReviewsCard">
+            <div class="ReviewsCard">
+
+                <img src="./human1.jpg" alt="" width="150px" width="100px" height="100px">
+                <div class="humantext">
+                    <h2>Sai Kumar</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+
+            </div>
+
+            <div class="ReviewsCard">
+                <img src="./human2.jpg" alt="" width="100px" height="100px">
+                <div class="humantext">
+                    <h2>Sai sree</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+
+            </div>
+
+            <div class="ReviewsCard">
+                <img src="./huamn3.jpg" alt="" width="100px" height="100px">
+                <div class="humantext">
+                    <h2>Praveen Sai</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+
+
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <section class="WhyBackground">
+        <div class="why">
+            <h1>Why Choose us</h1>
+            <img src="./Fruits.png" alt="">
+        </div>
+
+        <div class="Kid">
+            <img src="./Kid.png" alt="" width="200px" height="200px">
+
+            <div class="text">
+                <h2>Quality</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam magni nulla id beatae eaque
+                    consectetur nisi dolores mollitia? Voluptates commodi quos vel modi eum fugiat officia sed eius
+                    alias laborum.</p>
+            </div>
+        </div>
+
+        <div class="Guava">
+
+            <div class="Guavatext">
+                <h2>Fresh</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, ducimus veritatis velit blanditiis a
+                    quia reprehenderit voluptatem facere omnis perferendis molestias delectus temporibus sint.
+                    Dignissimos nisi deleniti excepturi asperiores aut?</p>
+            </div>
+            <img src="./Guava.png" alt="" width="200px" height="200px">
+        </div>
+
+        <div class="Mango2">
+            <img src="./Mango2.png" alt="" width="200px" height="200px">
+            <div class="Mango2text">
+                <h2>Fresh</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, ducimus veritatis velit blanditiis a
+                    quia reprehenderit voluptatem facere omnis perferendis molestias delectus temporibus sint.
+                    Dignissimos nisi deleniti excepturi asperiores aut?</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+        <div class="MainMainCard">
+            <div>
+                <img src="./banana.jpg" alt="" width="100px" height="100px">
+            </div>
+
+
+
+            <div>
+                <img src="./Mango.jpg" alt="" width="100px" height="100px">
+            </div>
+
+            <div>
+                <img src="./orange.jpg" alt="" width="100px" height="100px">
+            </div>
+
+            <div>
+                <img src="./watermelon.jpg" alt="" width="100px" height="100px">
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>Made with love by @SaiKumar</h3>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
